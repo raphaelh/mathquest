@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(npm run deploy*)",
+      "Bash(rtk npm run deploy*)",
+      "Bash(./deploy.sh*)",
+      "Bash(bash deploy.sh*)",
+      "Bash(npx gh-pages*)"
+    ]
+  }
+}
